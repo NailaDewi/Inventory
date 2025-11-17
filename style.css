@@ -1,0 +1,31 @@
+body {
+  background-color: #fce4ec; /* Light pink background */
+  color: #333;
+}
+
+.navbar {
+  background-color: #e91e63 !important; /* Hot pink navbar */
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link {
+  color: #fff !important;
+}
+
+.btn-primary {
+  background-color: #ad1457; /* Darker pink button */
+  border-color: #ad1457;
+}
+
+.btn-primary:hover {
+  background-color: #880e4f; /* Even darker pink on hover */
+  border-color: #880e4f;
+}
+
+.table thead {
+  background-color: #f8bbd0; /* Lighter pink table header */
+}
+
+.container h1 {
+  color: #c2185b; /* Pink heading */
+}
